@@ -1,0 +1,10 @@
+{
+  "name": "条码扫描器",
+  "short_name": "条码扫描",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#111827",
+  "description": "本地条码识别与扫描历史工具",
+  "icons": []
+}
