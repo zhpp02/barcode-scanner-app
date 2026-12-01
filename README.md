@@ -1,13 +1,6 @@
-# 条码扫描器（PWA）
+# 条码扫描器 V3
 
-- 手机摄像头实时扫描条码/二维码
-- 显示识别内容，支持复制
-- 本地扫描历史（最多保留 100 条）
-- 可手动输入条码
-- PWA 可添加到手机主屏幕
+部署：将 index.html、manifest.webmanifest、sw.js 上传到 GitHub Pages 仓库根目录并覆盖旧版本。访问 Pages 的 HTTPS URL，用 Safari 非无痕模式测试。首次启动扫码引擎需要联网（CDN）；相册图片识别同样需要加载识别库。
 
-## 使用方式
-摄像头权限通常要求 HTTPS（或 localhost）。把文件部署到 HTTPS 静态站点（例如 GitHub Pages），使用 iPhone Safari 打开后点“开始扫描”，允许摄像头访问。初次加载需要联网下载 ZXing 识别库；之后 Service Worker 会尝试缓存页面及识别库，方便离线使用。
-
-## iPhone 安装
-Safari 打开部署地址 → 分享 → 添加到主屏幕。
+功能：摄像头连续识别、切换前后摄、相册图片扫码、手动输入、复制、历史记录本地存储。
+如果相机无法启动，请在 iPhone 设置 > Safari > 摄像头中确认网站权限，并确保网址是 HTTPS。
